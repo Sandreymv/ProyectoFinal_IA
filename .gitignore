@@ -1,0 +1,11 @@
+# Datos: NO se suben al repositorio (regla del proyecto)
+data/
+*.csv
+*.zip
+
+# Entorno virtual
+.venv/
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
