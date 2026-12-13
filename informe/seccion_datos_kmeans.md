@@ -36,12 +36,12 @@ Con las **227.454 recetas** que quedaron vimos que la receta típica tarda 40 mi
 
 | Familia | Recetas | Calorías | Minutos | Ejemplos | Sección en la app |
 |:--|--:|--:|--:|:--|:--|
-| **Bocados ligeros y rápidos** | 9 % | 63 | 18 | Salsas para untar, pasabocas | Algo rápido y ligero |
+| **Bocados ligeros y rápidos** | 9 % | 64 | 18 | Salsas para untar, pasabocas | Algo rápido y ligero |
 | **Dulces ligeros y frutales** | 12 % | 136 | 20 | Batidos, frutas, pudines | Antojo dulce |
-| **Clásicos de todos los días** | 25 % | 220 | 36 | Panes, muffins | Lo de siempre |
-| **Proteína magra** | 14 % | 291 | 42 | Pollo, carne, albóndigas | Alto en proteína |
-| **Postres pesados** | 15 % | 575 | 48 | Tortas y pasteles | Para darse un gusto |
-| **Platos fuertes contundentes** | 26 % | 622 | 55 | Guisos, pasteles salados | Comida que llena |
+| **Clásicos de todos los días** | 25 % | 220 | 37 | Panes, muffins | Lo de siempre |
+| **Proteína magra** | 14 % | 292 | 41 | Pollo, carne, albóndigas | Alto en proteína |
+| **Postres pesados** | 15 % | 578 | 48 | Tortas y pasteles | Para darse un gusto |
+| **Platos fuertes contundentes** | 26 % | 623 | 55 | Guisos, pasteles salados | Comida que llena |
 
 *Calorías por porción y minutos de una receta típica. Los porcentajes están redondeados y por eso suman 101.*
 
