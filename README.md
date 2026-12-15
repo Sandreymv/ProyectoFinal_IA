@@ -7,11 +7,11 @@ Proyecto final de Inteligencia Artificial. Analiza ~230.000 recetas de Food.com 
 ## Integrantes
 - Santiago Andrey Morales Valencia - 238053
 - Valentina Betancourt Caicedo - 202459411
-- [Persona 3 - código]
+- Dilan Joseph Sanchez Silva - 2380492
 
 ## Contenido
 - `proyecto_olla.ipynb`: notebook con las partes 0, 1, 2 y 3
-- `informe/`: secciones del informe ejecutivo y figuras
+- `Informe_Que_hay_en_la_olla.docx`: informe ejecutivo para el equipo de producto
 - `requirements.txt`: versiones fijas de las librerías
 
 ## Cómo correrlo
